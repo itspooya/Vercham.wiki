@@ -126,5 +126,5 @@ output must show the new network added
 ![](https://user-images.githubusercontent.com/5486513/75586878-74377680-5a8a-11ea-8ce3-ed687332509b.png)
 
 ***
-[Second part](https://github.com/itspooya/Vercham/wiki/Setup-node)
-[Third part](https://github.com/itspooya/Vercham/wiki/Setup-load-balancer)
+* [Second part](https://github.com/itspooya/Vercham/wiki/Setup-node)
+* [Third part](https://github.com/itspooya/Vercham/wiki/Setup-load-balancer)
