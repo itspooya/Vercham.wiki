@@ -11,7 +11,7 @@ Setup consists of 2 parts:
 * Setting up virtual networks for virtualbox
 * Installing Ubuntu server
 * Setting up internal network for virtualbox network inside Ubuntu server
-2. Setup node and loadbalancer
+2. Setup [node](https://github.com/itspooya/Vercham/wiki/Setup-node) and loadbalancer
 3. Testing if it works
 
 First open the virtualbox like picture below and click host network manager
